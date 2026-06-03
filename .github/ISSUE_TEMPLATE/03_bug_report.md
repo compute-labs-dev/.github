@@ -4,6 +4,7 @@ about: Something isn't working as expected
 ---
 
 <!--- Provide a general summary of the issue in the Title above -->
+<!--- Do not include secrets, private keys, access tokens, passwords, customer data, or other sensitive information in public issues. -->
 
 ## Expected Behavior
 <!--- Describe what should happen -->

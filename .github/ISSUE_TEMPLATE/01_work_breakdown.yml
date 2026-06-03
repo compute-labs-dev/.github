@@ -7,6 +7,7 @@ body:
     attributes:
       value: |
         Thanks for using this template to break down work into manageable components!
+        Do not include secrets, private keys, access tokens, passwords, customer data, or other sensitive information in public issues.
 
   - type: textarea
     id: component-behavior
@@ -37,4 +38,4 @@ body:
       label: Confirmation
       options:
         - label: This work is estimated to be 1 workday or less, or I am going to break down this issue further with sub-issues.
-          required: true 
+          required: true

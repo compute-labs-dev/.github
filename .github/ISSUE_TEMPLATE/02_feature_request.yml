@@ -7,6 +7,7 @@ body:
     attributes:
       value: |
         Thanks for suggesting a feature that could improve this project!
+        Do not include secrets, private keys, access tokens, passwords, customer data, or other sensitive information in public issues.
 
   - type: textarea
     id: current-behavior
@@ -42,11 +43,11 @@ body:
       label: Context
       description: How has this issue affected you? What are you trying to accomplish?
       placeholder: Providing context helps us come up with a solution that is most useful in the real world
-      
+
   - type: checkboxes
     id: confirmation
     attributes:
       label: Confirmation
       options:
         - label: This feature request is estimated to be 1 workday or less, or I am going to break down this issue further with sub-issues.
-          required: true 
+          required: true

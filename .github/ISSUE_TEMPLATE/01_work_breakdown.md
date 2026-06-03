@@ -4,6 +4,7 @@ about: A smaller component of work
 ---
 
 <!--- Provide a general summary of the work required for the Title above -->
+<!--- Do not include secrets, private keys, access tokens, passwords, customer data, or other sensitive information in public issues. -->
 
 ## Necessary Component/Activity Behavior
 <!--- What behavior is required for this component to work properly -->

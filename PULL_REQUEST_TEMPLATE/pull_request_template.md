@@ -8,6 +8,8 @@
 
 [Provide a brief description of the changes in this PR]
 
+Do not include secrets, private keys, access tokens, passwords, customer data, or other sensitive information in this PR.
+
 ## **Type of Change**
 
 - [ ]  Bug fix (non-breaking change that fixes an issue)
@@ -71,9 +73,9 @@
 - [ ]  Review code for logical errors
 - [ ]  Ensure adherence to architecture patterns
 - [ ]  Verify code addresses the issue requirements
-    
+
     The PR should only address the issue that it’s trying to resolve
-    
+
     - should not contain irrelevant code changes
         - will the code work without this
         - and does the code resolve the issue the PR is focused on

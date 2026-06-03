@@ -4,6 +4,7 @@ about: Something can be improved/added
 ---
 
 <!--- Provide a general summary of the feature request in the Title above -->
+<!--- Do not include secrets, private keys, access tokens, passwords, customer data, or other sensitive information in public issues. -->
 
 ## Current Behavior
 <!--- Describe how it currently works -->
